@@ -1,0 +1,10 @@
+
+
+#define IOT_CONFIG_WIFI_SSID "vodafone64D8"
+#define IOT_CONFIG_WIFI_PASSWORD "GTHDNHNZMLZTZ3"
+
+#define IOT_CONFIG_IOTHUB_FQDN "IoTHubPracticaISSEquipo1.azure-devices.net"
+#define IOT_CONFIG_DEVICE_ID "prueba"
+#define IOT_CONFIG_DEVICE_KEY "pI9jbm5oh2DgnT3w4pExgw419aGaLVaqbmH2lP5jfI0="
+
+#define TELEMETRY_FREQUENCY_MILLISECS 30000
